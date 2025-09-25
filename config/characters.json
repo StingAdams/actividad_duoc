@@ -1,0 +1,67 @@
+{
+  "characters": {
+    "warrior": {
+      "name": "Guerrero",
+      "color": [255, 100, 100],
+      "stats": {
+        "health": 100,
+        "speed": 5,
+        "attack_damage": 15,
+        "attack_range": 30,
+        "attack_cooldown": 500
+      },
+      "sprite": {
+        "width": 40,
+        "height": 60,
+        "sprite_file": "warrior.png"
+      },
+      "special_abilities": {
+        "has_double_jump": false,
+        "has_dash": false,
+        "defense_boost": 1.0
+      }
+    },
+    "mage": {
+      "name": "Mago",
+      "color": [100, 100, 255],
+      "stats": {
+        "health": 80,
+        "speed": 4,
+        "attack_damage": 20,
+        "attack_range": 50,
+        "attack_cooldown": 700
+      },
+      "sprite": {
+        "width": 35,
+        "height": 65,
+        "sprite_file": "mage.png"
+      },
+      "special_abilities": {
+        "has_double_jump": false,
+        "has_dash": false,
+        "defense_boost": 0.8
+      }
+    },
+    "ninja": {
+      "name": "Ninja",
+      "color": [100, 255, 100],
+      "stats": {
+        "health": 90,
+        "speed": 7,
+        "attack_damage": 12,
+        "attack_range": 25,
+        "attack_cooldown": 300
+      },
+      "sprite": {
+        "width": 35,
+        "height": 55,
+        "sprite_file": "ninja.png"
+      },
+      "special_abilities": {
+        "has_double_jump": true,
+        "has_dash": true,
+        "defense_boost": 0.9
+      }
+    }
+  }
+}
